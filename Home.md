@@ -4,11 +4,11 @@ You will learn how to configure the *pnap* Terraform provider and use it to depl
 
 ## Sections
 
-* Configuring the provider
-* Authentication
-* Example usage
-* Argument reference
-* Attributes reference
+* [Configuring the provider](https://github.com/phoenixnap/terraform-provider-pnap/wiki/Configuring-the-pnap-provider)
+* [Authentication](https://github.com/phoenixnap/terraform-provider-pnap/wiki/Authentication)
+* [Example usage](https://github.com/phoenixnap/terraform-provider-pnap/wiki/Example-usage)
+* [Arguments reference](https://github.com/phoenixnap/terraform-provider-pnap/wiki/Arguments-reference)
+* [Attributes reference](https://github.com/phoenixnap/terraform-provider-pnap/wiki/Attributes-reference)
 
 ### Terraform Tutorials
 
