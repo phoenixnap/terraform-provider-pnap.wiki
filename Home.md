@@ -1,8 +1,14 @@
-Welcome to the terraform-provider-pnap wiki!
+The purpose of this wiki is to help you get started using Terraform with phoenixNAP's [Bare Metal Cloud](https://phoenixnap.com/bare-metal-cloud) (BMC) server platform. 
 
-Built with IaC compatibility in mind, Bare Metal Cloud is integrated with HashiCorp Terraform, allowing you to leverage a custom-built Terraform provider to deploy BMC servers in minutes with just a couple lines of code.
+You will learn how to configure the *pnap* Terraform provider and use it to deploy a BMC server with just a couple of lines of code.
 
-Below you will find more information about using Terraform with Bare Metal Cloud. 
+## Sections
+
+* Configuring the provider
+* Authentication
+* Example usage
+* Argument reference
+* Attributes reference
 
 ### Terraform Tutorials
 
