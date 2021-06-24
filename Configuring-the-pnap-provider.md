@@ -19,3 +19,5 @@ provider "pnap" {
   #
 }
 ```
+
+Check out the [Example usage](https://github.com/phoenixnap/terraform-provider-pnap/wiki/Example-usage) wiki page for instruction on how to configure your BMC resources. 
