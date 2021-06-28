@@ -1,4 +1,4 @@
-Before you can start deploying servers, you need to create a BMC account. Follow [https://bmc.phoenixnap.com/](phoenixNAP Bare Metal Cloud) to do so. 
+Before you can start deploying servers, you need to create a BMC account. Go to [this page](https://bmc.phoenixnap.com/) to do so. 
 
 Once you gain access to the BMC portal, navigate to the **API Credentials** tab on the left. 
 
